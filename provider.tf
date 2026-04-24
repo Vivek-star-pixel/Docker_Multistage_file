@@ -19,3 +19,4 @@ provider "azurerm" {
   features {}
   subscription_id = "c062a425-c2d5-45ea-abe3-e00aca98b5cf"
 }
+#fdsff
